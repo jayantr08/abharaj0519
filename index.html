@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">MyPortfolio</h2>
+      <ul>
+        <li><a href="#home"></a></li>
+                          <button style="background-color: blue; color: white; padding: 10px 20px; border: none; border-radius: 5px;"onclick="window.location.href='home.html';">
+  Home
+</button>
+
+        <li><a href="#about.html"></a></li>
+                    <button style="background-color: blue; color: white; padding: 10px 20px; border: none; border-radius: 5px;"onclick="window.location.href='about.html';">
+  About
+</button>
+
+        <li><a href="#skill.html"></a></li>
+            <button style="background-color: blue; color: white; padding: 10px 20px; border: none; border-radius: 5px;"onclick="window.location.href='skill.html';">
+  Skill
+</button>
+        <li><a href="#his.html"></a></li>
+        <button style="background-color: blue; color: white; padding: 10px 20px; border: none; border-radius: 5px;"onclick="window.location.href='his.html';">
+  Projects
+</button>
+
+
+        <li><a href="#pom.html"></a></li>
+        
+            
+       
+      <button style="background-color: blue; color: white; padding: 10px 20px; border: none; border-radius: 5px;"onclick="window.location.href='pom.html';">
+  Contact
+</button>
+
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="hero">
+      <h1>Hello, I'm <span>Jayant Rajauria</span></h1>
+      <p>Front-End Developer | Designer | Learner</p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer learning HTML, CSS, and JavaScript. I love building beautiful and functional websites.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill">
+      <p>HTML</p>
+      <div class="progress"><div style="width: 90%" ></div></div>
+    </div>
+    <div class="skill">
+      <p>CSS</p>
+      <div class="progress"><div style="width: 80%"></div></div>
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress"><div style="width: 70%"></div></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Digital Business Card</h3>
+      <p>A responsive card with personal info and social links.</p>
+    </div>
+    
+    <div class="project-card">
+      <h3>Sports Showroom Website</h3>
+      <p>Frontend UI for a sports product website.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
